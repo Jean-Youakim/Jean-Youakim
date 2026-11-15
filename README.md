@@ -1,29 +1,16 @@
-<!--
-**Jean-Youakim/Jean-Youakim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I'm currently working on ...
-- 🌱 I'm currently learning ...
-- 👯 I'm looking to collaborate on ...
-- 🤔 I'm looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 # Hi, I'm Jean Youakim 👋
 
-I'm a Computer Engineering student at the Lebanese American University (LAU), passionate about building things with code — from data-driven applications to AI-powered solutions.
+Computer Engineering student at the **Lebanese American University (LAU)**, CGPA 3.99. I build applied AI systems, from fire detection in camera feeds to prompt-injection defence for LLM agents, and I like building the hardware too.
+
+<!-- Add once the site is live: 🌐 **Portfolio:** https://your-domain -->
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 Right now
 
-- 🎓 Studying Computer Engineering at **LAU**
-- 🔭 Currently building and experimenting with **personal projects**
-- 📍 Based in Lebanon
+- 🔭 Building **Prompt-Injection Arena**, a red-vs-blue multi-agent LLM system in LangGraph (COE 548, Fall 2026)
+- 🏅 Graduated from the **LebNet Tech Fellows AI Track** with a Certificate of Distinction (33 of 102 fellows)
+- 📍 Based in Lebanon, open to software, AI/ML and engineering internships
 
 ---
 
@@ -38,32 +25,42 @@ I'm a Computer Engineering student at the Lebanese American University (LAU), pa
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
-**AI / ML & Data**
+**AI / ML**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat&logo=ultralytics&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+**LLMs & Agents**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+
+**Hardware & Tools**
+
+![Quartus](https://img.shields.io/badge/Quartus_Prime-0071C5?style=flat&logo=intel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
 ---
 
 ## 📂 Projects
 
-- **Smart Classroom Attendance System - Logic Design Lab:** A system designed to track and manage class attendance for the Logic Design laboratory course using digital circuit design principles.
-- **The Stacks - Data Structures Lab:** An online library management website designed to store, organize, search, and manage book collections through an interactive web platform.
-- **Heart Pulse Monitoring System - Electronics I Lab:** A signal conditioning circuit designed with multi-stage op-amps and active filters to amplify and isolate finger pulse signals for real-time visualization.
-- **World Cup 2026 Predictor:** A World Cup 2026 simulator that uses Monte Carlo simulations and an Elo-based rating system to predict tournament outcomes.
-- **Wildfire Detection:** AI-powered early-warning system for detecting fire and smoke in images using YOLOv8 and deep learning. Trained on the D-Fire dataset, with a focus on high-recall detection and alert-oriented evaluation for potential wildfire monitoring.
+- **[Wildfire Detection](https://github.com/Jean-Youakim/Wildfire-Detection):** fire and smoke early-warning system built on YOLOv8 and the D-Fire dataset. 97.8% alert recall at 98.2% precision on the held-out test set. LebNet Fellowship capstone.
+- **[World Cup 2026 Predictor](https://github.com/Jean-Youakim/World-Cup-2026-Predictor):** Elo ratings and a Random Forest driving 50,000+ Monte Carlo simulations. Published before kickoff; called Spain as champion and all four semifinalists.
+- **[Smart Classroom Attendance System](https://github.com/Jean-Youakim/Smart-Classroom-Attendance-System):** attendance machine designed in Quartus and breadboarded from 47 74LS logic chips. Logic Design Lab.
+- **[Heart Pulse Monitoring System](https://github.com/Jean-Youakim/Heart-Pulse-Monitoring-System):** multi-stage op-amp and active band-pass filter circuit that pulls a clean pulse from a noisy optical sensor. Electronics I Lab.
+- **[The Stacks Library](https://github.com/Jean-Youakim/The-Stacks-Library):** web app for organising and searching a personal book collection. Data Structures Lab.
 
 ---
 
 ## 📫 Get in Touch
 
-I'm always open to connecting, collaborating, or just having a good tech conversation.
-
 - 📧 Email: [jeanyouakim@gmail.com](mailto:jeanyouakim@gmail.com)
 - 💼 LinkedIn: [Jean Youakim](https://www.linkedin.com/in/jean-youakim-17b08837a/)
-
----
-
-*Thanks for stopping by!*
