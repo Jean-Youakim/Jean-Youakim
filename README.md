@@ -1,16 +1,6 @@
 # Hi, I'm Jean Youakim 👋
 
-Computer Engineering student at the **Lebanese American University (LAU)**, CGPA 3.99. I build applied AI systems, from fire detection in camera feeds to prompt-injection defence for LLM agents, and I like building the hardware too.
-
-<!-- Add once the site is live: 🌐 **Portfolio:** https://your-domain -->
-
----
-
-## 🧑‍💻 Right now
-
-- 🔭 Building **Prompt-Injection Arena**, a red-vs-blue multi-agent LLM system in LangGraph (COE 548, Fall 2026)
-- 🏅 Graduated from the **LebNet Tech Fellows AI Track** with a Certificate of Distinction (33 of 102 fellows)
-- 📍 Based in Lebanon, open to software, AI/ML and engineering internships
+Computer Engineering student at the **Lebanese American University (LAU)**, CGPA 3.99. I build applied AI systems, from fire detection in camera feeds to prompt-injection defence for LLM agents, and I enjoy building hardware too.
 
 ---
 
@@ -50,17 +40,17 @@ Computer Engineering student at the **Lebanese American University (LAU)**, CGPA
 
 ---
 
-## 📂 Projects
+## 🔭 Projects
 
-- **[Wildfire Detection](https://github.com/Jean-Youakim/Wildfire-Detection):** fire and smoke early-warning system built on YOLOv8 and the D-Fire dataset. 97.8% alert recall at 98.2% precision on the held-out test set. LebNet Fellowship capstone.
-- **[World Cup 2026 Predictor](https://github.com/Jean-Youakim/World-Cup-2026-Predictor):** Elo ratings and a Random Forest driving 50,000+ Monte Carlo simulations. Published before kickoff; called Spain as champion and all four semifinalists.
-- **[Smart Classroom Attendance System](https://github.com/Jean-Youakim/Smart-Classroom-Attendance-System):** attendance machine designed in Quartus and breadboarded from 47 74LS logic chips. Logic Design Lab.
-- **[Heart Pulse Monitoring System](https://github.com/Jean-Youakim/Heart-Pulse-Monitoring-System):** multi-stage op-amp and active band-pass filter circuit that pulls a clean pulse from a noisy optical sensor. Electronics I Lab.
-- **[The Stacks Library](https://github.com/Jean-Youakim/The-Stacks-Library):** web app for organising and searching a personal book collection. Data Structures Lab.
+- **[Wildfire Detection](https://github.com/Jean-Youakim/Wildfire-Detection):** Fire and smoke early-warning system built on YOLOv8 and the D-Fire dataset. Achieved 97.8% alert recall at 98.2% precision on the held-out test set. LebNet Fellowship capstone.
+- **[World Cup 2026 Predictor](https://github.com/Jean-Youakim/World-Cup-2026-Predictor):** Elo ratings and a Random Forest model driving 50,000+ Monte Carlo simulations. Published before kickoff; called Spain as champion and all four semifinalists.
+- **[Smart Classroom Attendance System](https://github.com/Jean-Youakim/Smart-Classroom-Attendance-System):** Attendance machine designed in Quartus and breadboarded from 47 74LS logic chips. Logic Design Lab.
+- **[Heart Pulse Monitoring System](https://github.com/Jean-Youakim/Heart-Pulse-Monitoring-System):** Multi-stage op-amp and active band-pass filter circuit that extracts a clean pulse from a noisy optical sensor. Electronics I Lab.
+- **[The Stacks Library](https://github.com/Jean-Youakim/The-Stacks-Library):** Web app for organizing and searching a personal book collection. Data Structures Lab.
 
 ---
 
-## 📫 Get in Touch
+## 🤝 Get in Touch
 
 - 📧 Email: [jeanyouakim@gmail.com](mailto:jeanyouakim@gmail.com)
 - 💼 LinkedIn: [Jean Youakim](https://www.linkedin.com/in/jean-youakim-17b08837a/)
