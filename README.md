@@ -30,6 +30,9 @@ Computer Engineering student at the **Lebanese American University (LAU)**, CGPA
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Google_Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat&logo=google&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-4A154B?style=flat&logo=database&logoColor=white)
 
 **Hardware & Tools**
 
@@ -42,6 +45,7 @@ Computer Engineering student at the **Lebanese American University (LAU)**, CGPA
 
 ## 🔭 Projects
 
+- **[Prompt-Injection Arena](https://github.com/Jean-Youakim/Prompt-Injection-Arena):** Red-vs-blue multi-agent arena built with LangGraph for testing prompt-injection defences. Features an Attacker, learning Defender, deterministic Judge, RAG, sandboxed email/document tasks, and a validated rule-learning replay workflow.
 - **[Wildfire Detection](https://github.com/Jean-Youakim/Wildfire-Detection):** Fire and smoke early-warning system built on YOLOv8 and the D-Fire dataset. Achieved 97.8% alert recall at 98.2% precision on the held-out test set. LebNet Fellowship capstone.
 - **[World Cup 2026 Predictor](https://github.com/Jean-Youakim/World-Cup-2026-Predictor):** Elo ratings and a Random Forest model driving 50,000+ Monte Carlo simulations. Published before kickoff; called Spain as champion and all four semifinalists.
 - **[Smart Classroom Attendance System](https://github.com/Jean-Youakim/Smart-Classroom-Attendance-System):** Attendance machine designed in Quartus and breadboarded from 47 74LS logic chips. Logic Design Lab.
