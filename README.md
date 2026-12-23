@@ -28,7 +28,7 @@ My work spans applied AI, databases, and web development, with a focus on projec
 | [**Prompt-Injection Arena**](https://github.com/Jean-Youakim/Prompt-Injection-Arena) | A red-vs-blue LangGraph arena where an attacker, defender, target assistant, and deterministic judge test and improve defenses against prompt injection. | LangGraph · LangChain · ChromaDB · Pydantic · Streamlit |
 | [**Wildfire Detection**](https://github.com/Jean-Youakim/Wildfire-Detection) | Camera-ready fire and smoke detection that optimizes for operational alert recall rather than mAP alone. | YOLOv8 · PyTorch · OpenCV · Streamlit |
 | [**World Cup 2026 Predictor**](https://github.com/Jean-Youakim/World-Cup-2026-Predictor) | Elo ratings plus a Random Forest model run through 50,000+ tournament simulations. Published before kickoff; it predicted Spain as champion and four semifinalists. | Python · Pandas · scikit-learn · Jupyter |
-| [**Portfolio**](https://github.com/Jean-Youakim/portfolio) | My interactive personal site, complete with a terminal hero, command palette, case studies, resume, coursework, and contact details. | Next.js · TypeScript · Tailwind · Motion · GSAP |
+| **Portfolio** | My interactive personal site, complete with a terminal hero, command palette, case studies, resume, coursework, and contact details. | Next.js · TypeScript · Tailwind · Motion · GSAP |
 
 ## Selected results
 
