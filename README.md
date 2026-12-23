@@ -1,12 +1,10 @@
-<!-- A little corner of GitHub where software, systems, and hardware meet. -->
-
 <div align="center">
 
-# Hi, I'm Jean Youakim 👋
+# Hi, I'm Jean Youakim
 
-### Computer Engineering student · Applied AI builder · Hardware tinkerer
+### Computer Engineering student · Applied AI · Embedded Systems
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=I+build+systems+that+learn%2C+reason%2C+and+detect.;I+like+clean+models%2C+useful+interfaces%2C+and+hardware.;Currently+studying+Computer+Engineering+at+LAU." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Applied+AI+and+computer+vision;Software%2C+databases%2C+and+embedded+systems;Computer+Engineering+at+LAU" alt="Typing introduction" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jean--youakim.vercel.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-jean-youakim.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean_Youakim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-youakim-17b08837a/)
@@ -16,11 +14,11 @@
 
 ## About me
 
-I’m a Computer Engineering student at the **Lebanese American University (LAU)** with a **3.99 CGPA** and a habit of turning real problems into working systems.
+I’m a Computer Engineering student at the **Lebanese American University (LAU)** with a **3.99 CGPA**.
 
-My work spans AI, databases, embedded systems, and web development. I enjoy projects that combine multiple layers—data, model, interface, and hardware—and I care about making the result useful, measurable, and understandable.
+My work spans AI, databases, embedded systems, and web development, with a focus on projects that combine data, models, interfaces, and hardware.
 
-> **A few things I’m curious about right now:** reliable AI agents, prompt-injection defenses, applied computer vision, and making embedded systems behave a little more intelligently.
+> **Current interests:** reliable AI agents, prompt-injection defenses, applied computer vision, and embedded systems.
 
 ## My work in 30 seconds
 
@@ -99,8 +97,7 @@ principles  ->  measure carefully, explain decisions, build end to end
 
 <div align="center">
 
-**Have a problem that needs to become a prototype?**  
-Let’s build it.
+**Open to research, internships, and software or hardware projects.**
 
 [![Email me](https://img.shields.io/badge/Email_me-jeanyouakim@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeanyouakim@gmail.com)
 
